@@ -1,61 +1,144 @@
+
+<!-- ================= HERO ================= -->
+
 <div align="center">
 
-# Kareem Mohamed
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090f,50:101d35,100:00d9ff&text=KAREEM%20MOHAMED&fontColor=ffffff&fontSize=48&fontAlignY=48&desc=CYBERSECURITY%20%7C%20DISCIPLINE%20%7C%20GROWTH&descSize=14&descAlignY=68&animation=fadeIn" />
 
-### Cybersecurity Learner · Karate Black Belt
+<br/>
 
-**Curious about how technology works. Committed to learning how to make it safer.**
+<a href="https://github.com/kareem-m-infosec">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+the+world+of+Cybersecurity;Learning+Computer+Science+step+by+step;Building+skills+through+consistent+practice;Black+Belt+%7C+8+Years+of+Karate" />
+</a>
 
-[GitHub](https://github.com/kareem-m-infosec)
+<br/><br/>
+
+<a href="https://github.com/kareem-m-infosec">
+<img src="https://img.shields.io/badge/GitHub-kareem--m--infosec-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<img src="https://img.shields.io/badge/Focus-Cybersecurity-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Karate-Black%20Belt-222222?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## About
+## `01 / WHO I AM`
 
-I’m Kareem Mohamed, an aspiring cybersecurity professional interested in information security, computer science, and practical technology projects. I’m building my knowledge step by step through structured learning, hands-on practice, and personal projects.
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-Outside technology, karate has been a major part of my life: I have trained for **8 years** and earned a **black belt**. That journey has helped me develop discipline, patience, consistency, and the ability to keep working toward long-term goals.
+Hi, I'm **Kareem Mohamed**.
 
-## Areas I’m exploring
+I'm an aspiring cybersecurity professional with a growing interest in information security, computer science, and technology.
 
-- **Cybersecurity:** Security fundamentals, ethical and authorized testing, and defensive security.
-- **Computer science:** Programming concepts and software foundations.
-- **Practical projects:** Building and improving projects on GitHub.
-- **Personal development:** Developing my English and Turkish language skills.
+I believe that real progress comes from curiosity, consistency, and practical learning.
 
-## Learning path
+My journey combines two worlds:
 
-- IBM SkillsBuild learning resources
-- CS50x — Introduction to Computer Science
-- Introductory penetration-testing concepts
-- English and Turkish language foundations (A1 learning goals)
+- **Technology:** Exploring cybersecurity and computer science.
+- **Martial Arts:** 8 years of karate training and a black belt.
 
-*These are learning interests, not a claim that every course or certification has been completed.*
+I approach every challenge with patience, discipline, and determination.
 
-## Beyond the keyboard
+<br clear="right"/>
 
-**Karate — 8 years | Black Belt**
+---
 
-Eight years of training have taught me discipline, respect, focus, and resilience. I bring the same mindset to learning cybersecurity.
+## `02 / MY TECHNICAL JOURNEY`
 
-## What I’m working toward
+<div align="center">
 
-- Strengthening my cybersecurity foundations.
-- Building original projects.
-- Practicing ethical cybersecurity.
-- Developing my technical and communication skills.
-- Contributing positively to the tech community.
+| AREA | CURRENT DIRECTION |
+|:---:|:---|
+| 🛡️ Cybersecurity | Security fundamentals & ethical testing |
+| 💻 Computer Science | CS50x learning journey |
+| 🌐 Technology | Exploring practical projects |
+| 📚 Education | IBM SkillsBuild learning resources |
+| 🌍 Languages | English & Turkish — A1 learning goals |
 
-## Find me on GitHub
+</div>
 
-- **GitHub:** [@kareem-m-infosec](https://github.com/kareem-m-infosec)
+---
+
+## `03 / MY LEARNING ENVIRONMENT`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/IBM-SkillsBuild-1261FE?style=flat-square&logo=ibm&logoColor=white"/>
+<img src="https://img.shields.io/badge/CS50x-Introduction_to_CS-212121?style=flat-square"/>
+<img src="https://img.shields.io/badge/GitHub-Project_Building-181717?style=flat-square&logo=github"/>
+
+</div>
+
+I'm focused on building a strong foundation before moving toward more advanced cybersecurity topics.
+
+---
+
+## `04 / BEYOND TECHNOLOGY`
+
+<div align="center">
+
+### 🥋 KARATE — 8 YEARS OF DISCIPLINE
+
+<img src="https://img.shields.io/badge/Experience-8%20Years-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Rank-Black%20Belt-222222?style=for-the-badge"/>
+
+</div>
+
+Karate is more than a sport to me.
+
+Eight years of training have shaped my mindset and taught me:
+
+- Discipline under pressure.
+- Respect and self-control.
+- Patience and consistency.
+- Resilience when facing challenges.
+
+**The same mindset I bring to cybersecurity: train, learn, improve, repeat.**
+
+---
+
+## `05 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=kareem-m-infosec&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=kareem-m-infosec&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kareem-m-infosec&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+
+</div>
+
+---
+
+## `06 / MY PRINCIPLES`
+
+<div align="center">
+
+| PRINCIPLE | MEANING |
+|:---|:---|
+| Curiosity | Never stop asking questions. |
+| Discipline | Consistency beats temporary motivation. |
+| Integrity | Use knowledge responsibly. |
+| Growth | Improve a little every day. |
+
+</div>
 
 ---
 
 <div align="center">
 
-*Learn with curiosity. Practice with discipline. Build with purpose.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,100:101d35&height=120&section=footer"/>
+
+### LEARN • PRACTICE • BUILD • REPEAT
+
+**Kareem Mohamed | Cybersecurity Journey**
+
+<img src="https://komarev.com/ghpvc/?username=kareem-m-infosec&style=flat-square&color=00d9ff&label=PROFILE+VIEWS"/>
 
 </div>
