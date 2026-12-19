@@ -1,144 +1,100 @@
 
-<!-- ================= HERO ================= -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090f,50:101d35,100:00d9ff&text=KAREEM%20MOHAMED&fontColor=ffffff&fontSize=48&fontAlignY=48&desc=CYBERSECURITY%20%7C%20DISCIPLINE%20%7C%20GROWTH&descSize=14&descAlignY=68&animation=fadeIn" />
+<img src="assets/cyber-orbit.svg" width="100%" alt="Kareem Mohamed — Cybersecurity Developer" />
 
-<br/>
+### `CYBERSECURITY • SOFTWARE DEVELOPMENT • SECURITY RESEARCH`
 
-<a href="https://github.com/kareem-m-infosec">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+the+world+of+Cybersecurity;Learning+Computer+Science+step+by+step;Building+skills+through+consistent+practice;Black+Belt+%7C+8+Years+of+Karate" />
-</a>
+**I build with curiosity, think with a security mindset, and grow through discipline.**
 
-<br/><br/>
-
-<a href="https://github.com/kareem-m-infosec">
-<img src="https://img.shields.io/badge/GitHub-kareem--m--infosec-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/Focus-Cybersecurity-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Karate-Black%20Belt-222222?style=for-the-badge"/>
+<a href="https://github.com/kareem-m-infosec"><img src="https://img.shields.io/badge/GitHub-kareem--m--infosec-101820?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<img src="https://img.shields.io/badge/Focus-Cybersecurity-00D9C5?style=flat-square" alt="Cybersecurity" />
+<img src="https://img.shields.io/badge/Karate-Black%20Belt-101820?style=flat-square" alt="Karate Black Belt" />
 
 </div>
 
 ---
 
-## `01 / WHO I AM`
+## `01 / PROFILE`
 
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+I'm **Kareem Mohamed**, a technology-focused learner and developer building a strong path in **cybersecurity and computer science**. I’m interested in understanding how software and systems work, how vulnerabilities emerge, and how thoughtful engineering can make technology safer.
 
-Hi, I'm **Kareem Mohamed**.
+My approach is practical: learn the fundamentals, test what I understand in authorized environments, document the process, and turn knowledge into useful projects.
 
-I'm an aspiring cybersecurity professional with a growing interest in information security, computer science, and technology.
+Outside technology, I have trained in **Karate for 8 years and earned a black belt**. The discipline, patience, and consistency developed through training shape the way I approach technical challenges too.
 
-I believe that real progress comes from curiosity, consistency, and practical learning.
+## `02 / SECURITY & DEVELOPMENT INTERESTS`
 
-My journey combines two worlds:
+```text
+┌─ AREAS OF FOCUS ─────────────────────────────────────────────┐
+│                                                              │
+│  [01] Cybersecurity       Security fundamentals & safe       │
+│                           penetration-testing concepts       │
+│                                                              │
+│  [02] Software Development  Building and improving practical │
+│                             GitHub projects                   │
+│                                                              │
+│  [03] Computer Science    Core concepts, problem-solving,     │
+│                           and how systems work                │
+│                                                              │
+│  [04] Security + Code     Exploring the connection between   │
+│                           programming and cybersecurity      │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
 
-- **Technology:** Exploring cybersecurity and computer science.
-- **Martial Arts:** 8 years of karate training and a black belt.
+## `03 / COMPLETED LEARNING`
 
-I approach every challenge with patience, discipline, and determination.
+| Program / Activity | Focus |
+|:--|:--|
+| **Cisco — Junior Cybersecurity Analyst** | Cybersecurity foundations |
+| **CS50x — Introduction to Computer Science** | Computer science and problem-solving |
+| **IBM SkillsBuild** | Technology and professional learning |
+| **Introduction to Penetration Testing** | Ethical testing concepts and methodology |
+| **English — A1** | Language development |
+| **Turkish — A1** | Language development |
 
-<br clear="right"/>
+*Learning milestones and completed coursework. Individual certificates can be linked when their public URLs are available.*
 
----
+## `04 / PROJECTS & CONTRIBUTIONS`
 
-## `02 / MY TECHNICAL JOURNEY`
+- **5+ GitHub projects** — building, documenting, and improving practical work.
+- **Turkey mapping project** — exploring map creation and geographic presentation.
+- **Technical writing** — preparing a concise technical article about the connection between programming and cybersecurity.
+- **Zooniverse** — contributing as a volunteer to a citizen-science platform.
 
-<div align="center">
+> I value projects that show how I think, what I can build, and how I learn from each iteration.
 
-| AREA | CURRENT DIRECTION |
-|:---:|:---|
-| 🛡️ Cybersecurity | Security fundamentals & ethical testing |
-| 💻 Computer Science | CS50x learning journey |
-| 🌐 Technology | Exploring practical projects |
-| 📚 Education | IBM SkillsBuild learning resources |
-| 🌍 Languages | English & Turkish — A1 learning goals |
-
-</div>
-
----
-
-## `03 / MY LEARNING ENVIRONMENT`
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/IBM-SkillsBuild-1261FE?style=flat-square&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/CS50x-Introduction_to_CS-212121?style=flat-square"/>
-<img src="https://img.shields.io/badge/GitHub-Project_Building-181717?style=flat-square&logo=github"/>
-
-</div>
-
-I'm focused on building a strong foundation before moving toward more advanced cybersecurity topics.
-
----
-
-## `04 / BEYOND TECHNOLOGY`
-
-<div align="center">
-
-### 🥋 KARATE — 8 YEARS OF DISCIPLINE
-
-<img src="https://img.shields.io/badge/Experience-8%20Years-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Rank-Black%20Belt-222222?style=for-the-badge"/>
-
-</div>
-
-Karate is more than a sport to me.
-
-Eight years of training have shaped my mindset and taught me:
-
-- Discipline under pressure.
-- Respect and self-control.
-- Patience and consistency.
-- Resilience when facing challenges.
-
-**The same mindset I bring to cybersecurity: train, learn, improve, repeat.**
-
----
-
-## `05 / GITHUB ANALYTICS`
+## `05 / THE DISCIPLINE BEHIND THE SCREEN`
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=kareem-m-infosec&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" />
+### `8 YEARS • KARATE • BLACK BELT`
 
-<br/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=kareem-m-infosec&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kareem-m-infosec&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+<img src="https://img.shields.io/badge/TRAINING-8%20YEARS-101820?style=for-the-badge" alt="8 years of karate" />
+<img src="https://img.shields.io/badge/RANK-BLACK%20BELT-00A896?style=for-the-badge" alt="Black belt" />
 
 </div>
 
----
+Karate is an important part of my story. Eight years of training taught me to stay focused, respect the process, remain calm under pressure, and keep improving even when progress takes time. These are the same principles I bring to software development and cybersecurity.
 
-## `06 / MY PRINCIPLES`
+## `06 / WHERE I'M HEADING`
+
+My long-term goal is to grow into a capable **cybersecurity and software engineering professional**: someone who can understand systems deeply, write reliable code, identify security weaknesses responsibly, and help build safer digital products.
+
+I want to keep developing through university study, hands-on projects, collaboration, and continuous learning — then use those skills to contribute to the wider technology community.
+
+## `07 / CONNECT`
+
+- **GitHub:** [@kareem-m-infosec](https://github.com/kareem-m-infosec)
 
 <div align="center">
 
-| PRINCIPLE | MEANING |
-|:---|:---|
-| Curiosity | Never stop asking questions. |
-| Discipline | Consistency beats temporary motivation. |
-| Integrity | Use knowledge responsibly. |
-| Growth | Improve a little every day. |
+```text
+[ curiosity ]  ->  [ learning ]  ->  [ building ]  ->  [ securing ]
+```
+
+**Think deeply. Build carefully. Secure responsibly.**
 
 </div>
 
----
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,100:101d35&height=120&section=footer"/>
-
-### LEARN • PRACTICE • BUILD • REPEAT
-
-**Kareem Mohamed | Cybersecurity Journey**
-
-<img src="https://komarev.com/ghpvc/?username=kareem-m-infosec&style=flat-square&color=00d9ff&label=PROFILE+VIEWS"/>
-
-</div>
