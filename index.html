@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050907">
+  <meta name="description" content="Kareem Mohamed — Cybersecurity enthusiast and software developer.">
+  <title>Kareem Mohamed | Cybersecurity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="scanline" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">K<span>/</span></span><span>KAREEM<span class="muted">.DEV</span></span></a>
+    <nav id="nav">
+      <a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a>
+    </nav>
+    <div class="top-status"><i></i> SYSTEM ONLINE <span id="clock">--:--:--</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span> DIGITAL SECURITY / PERSONAL PORTFOLIO</div>
+        <p class="hero-kicker">HELLO, WORLD. I'M</p>
+        <h1>KAREEM<br><span>MOHAMED</span><b class="cursor">_</b></h1>
+        <div class="role-line"><span class="prompt">root@kareem:~$</span> <span id="typedRole">cybersecurity enthusiast</span></div>
+        <p class="hero-description">Curious mind. Security-first thinking. Building, breaking, learning — one line of code at a time.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">EXPLORE MY WORK <span>↗</span></a>
+          <a class="btn btn-ghost" href="#contact">GET IN TOUCH</a>
+        </div>
+        <div class="hero-meta"><span><i class="mini-dot"></i> EGYPT</span><span>•</span><span>ALWAYS LEARNING</span><span>•</span><span>BUILD 2026</span></div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="visual-label label-top">IDENTITY_SCAN // 001</div>
+        <div class="portrait-stage">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="orbit-node node-a"></div><div class="orbit-node node-b"></div><div class="orbit-node node-c"></div>
+          <div class="portrait-frame"><img src="assets/profile-photo.png" alt="Portrait of Kareem Mohamed"></div>
+          <div class="scan-beam"></div>
+          <div class="crosshair crosshair-a">+</div><div class="crosshair crosshair-b">+</div>
+          <div class="face-tag"><span class="pulse-dot"></span> BIOMETRIC PROFILE <strong>ACTIVE</strong></div>
+        </div>
+        <div class="visual-label label-bottom">LAT 30.0444° / LON 31.2357° <span>ENCRYPTED</span></div>
+      </div>
+      <div class="hero-side-code">01001011<br>01000001<br>01010010<br>01000101<br>01000101<br>01001101</div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track">
+      <span>CYBERSECURITY</span><b>✳</b><span>ETHICAL HACKING</span><b>✳</b><span>SOFTWARE DEVELOPMENT</span><b>✳</b><span>LINUX</span><b>✳</b><span>SECURITY RESEARCH</span><b>✳</b>
+      <span>CYBERSECURITY</span><b>✳</b><span>ETHICAL HACKING</span><b>✳</b><span>SOFTWARE DEVELOPMENT</span><b>✳</b><span>LINUX</span><b>✳</b><span>SECURITY RESEARCH</span><b>✳</b>
+    </div></section>
+
+    <section class="section wrap" id="about">
+      <div class="section-head reveal"><span class="section-index">01 / PROFILE</span><h2>ABOUT <em>ME</em></h2><span class="head-line"></span></div>
+      <div class="about-grid">
+        <div class="terminal-card reveal">
+          <div class="terminal-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>kareem@infosec: ~/profile</span><span class="terminal-lock">● SECURE</span></div>
+          <div class="terminal-body" id="terminalBody">
+            <p><span class="term-green">┌──(kareem㉿infosec)-[~]</span></p>
+            <p><span class="term-green">└─$</span> whoami</p>
+            <p class="term-output">Kareem Mohamed</p>
+            <p><span class="term-green">└─$</span> cat mission.txt</p>
+            <p class="term-output">Learn deeply. Build responsibly. Help make the digital world safer.</p>
+            <p><span class="term-green">└─$</span> <span id="terminalCommand"></span><span class="terminal-caret">█</span></p>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="big-statement">I’m driven by the challenge of understanding how technology works — and how to make it <span>more secure.</span></p>
+          <p>I'm developing my skills across cybersecurity, ethical hacking, Linux, and software development. I believe strong fundamentals, curiosity, and consistent practice are the foundation of meaningful work.</p>
+          <div class="about-facts"><div><strong>01</strong><span>SECURITY<br>MINDSET</span></div><div><strong>02</strong><span>HANDS-ON<br>LEARNING</span></div><div><strong>03</strong><span>BUILD WITH<br>PURPOSE</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <div class="section-head reveal"><span class="section-index">02 / TOOLKIT</span><h2>SKILLS & <em>INTERESTS</em></h2><span class="head-line"></span></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>CYBERSECURITY</h3><p>Security fundamentals, threat awareness, and safe testing practices.</p><div class="skill-meter"><span style="--level:78%"></span></div><small>ALWAYS IMPROVING</small></article>
+        <article class="skill-card reveal"><div class="skill-icon">⟩_</div><h3>LINUX & CLI</h3><p>Command-line workflows, system basics, and learning by doing.</p><div class="skill-meter"><span style="--level:72%"></span></div><small>ALWAYS IMPROVING</small></article>
+        <article class="skill-card reveal"><div class="skill-icon">{ }</div><h3>DEVELOPMENT</h3><p>Programming concepts and building useful web experiences.</p><div class="skill-meter"><span style="--level:68%"></span></div><small>ALWAYS IMPROVING</small></article>
+        <article class="skill-card reveal"><div class="skill-icon">◎</div><h3>SECURITY RESEARCH</h3><p>Exploring vulnerabilities, documentation, and responsible disclosure.</p><div class="skill-meter"><span style="--level:64%"></span></div><small>ALWAYS IMPROVING</small></article>
+      </div>
+      <p class="disclaimer reveal">Progress bars are visual profile indicators, not certifications or formal proficiency scores.</p>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-head reveal"><span class="section-index">03 / SELECTED WORK</span><h2>FEATURED <em>PROJECTS</em></h2><span class="head-line"></span></div>
+      <div class="projects-grid">
+        <a class="project-card reveal" href="https://github.com/kareem-m-infosec" target="_blank" rel="noreferrer"><div class="project-top"><span>PROJECT_001</span><span class="project-arrow">↗</span></div><div class="project-art art-one"><span>01</span><div class="art-ring"></div></div><h3>SECURITY LABS</h3><p>Hands-on learning notes, experiments, and security practice.</p><div class="project-tags"><span>LEARNING</span><span>SECURITY</span></div></a>
+        <a class="project-card reveal" href="https://github.com/kareem-m-infosec" target="_blank" rel="noreferrer"><div class="project-top"><span>PROJECT_002</span><span class="project-arrow">↗</span></div><div class="project-art art-two"><span>02</span><div class="art-brackets">{ }</div></div><h3>CODE WORKSPACE</h3><p>Programming projects and experiments as my skills grow.</p><div class="project-tags"><span>CODE</span><span>DEVELOPMENT</span></div></a>
+        <a class="project-card reveal" href="https://github.com/kareem-m-infosec" target="_blank" rel="noreferrer"><div class="project-top"><span>PROJECT_003</span><span class="project-arrow">↗</span></div><div class="project-art art-three"><span>03</span><div class="art-target">⌖</div></div><h3>FIELD NOTES</h3><p>Useful references, checklists, and technical documentation.</p><div class="project-tags"><span>RESEARCH</span><span>DOCS</span></div></a>
+      </div>
+      <p class="disclaimer reveal">Project cards are starter placeholders. Replace their descriptions and links with your real repositories before publishing.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="wrap contact-inner reveal"><div><span class="section-index">04 / OPEN CHANNEL</span><h2>LET'S BUILD<br><em>SOMETHING SECURE.</em></h2><p>Have an idea, a project, or a learning opportunity? Find me on GitHub.</p></div><a class="btn btn-primary contact-btn" href="https://github.com/kareem-m-infosec" target="_blank" rel="noreferrer">OPEN GITHUB <span>↗</span></a><div class="contact-orbit"></div></div>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">K<span>/</span></span><span>KAREEM<span class="muted">.DEV</span></span></a><span>DESIGNED TO LEARN. BUILT TO EVOLVE.</span><span>© <span id="year"></span> KAREEM MOHAMED</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
